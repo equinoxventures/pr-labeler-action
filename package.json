@@ -10,8 +10,8 @@
     "format:check": "prettier . --ignore-unknown --check"
   },
   "dependencies": {
-    "@actions/core": "^1.2.0",
-    "@actions/github": "^1.1.0",
+    "@actions/core": "^1.9.1",
+    "@actions/github": "^6.0.1",
     "matcher": "^2.0.0"
   },
   "devDependencies": {
@@ -19,11 +19,11 @@
     "@types/js-yaml": "^3.12.1",
     "@types/node": "^12.11.7",
     "@zeit/ncc": "^0.20.5",
-    "jest": "^24.9.0",
-    "js-yaml": "^3.13.1",
+    "jest": "^30.2.0",
+    "js-yaml": "^4.1.1",
     "nock": "^11.6.0",
     "prettier": "^2.4.1",
-    "ts-jest": "^24.1.0",
+    "ts-jest": "^29.4.5",
     "typescript": "^3.6.4"
   }
 }
